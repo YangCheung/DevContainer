@@ -1,0 +1,12 @@
+.git
+.jj
+.DS_Store
+.idea
+.vscode
+.devcontainer/.cache
+node_modules
+dist
+build
+coverage
+tmp
+target
